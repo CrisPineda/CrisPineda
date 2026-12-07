@@ -27,7 +27,7 @@
 <br>
 
 <img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="220" alt="coding">
-Graduado con honores en Ingeniería de Sistemas de la <a href="https://www.uceva.edu.co/" target="_blank"><strong>UCEVA</strong></a> <img src="https://media.giphy.com/media/3cwLpdCalQrML78gbe/giphy.gif" width="30" alt="grad">, con formación de posgrado en <b>Inteligencia Artificial</b>b y experiencia como desarrollador <b>Full Stack</b>b, docente universitario y creador de experiencias interactivas en <b>Unity y Realidad Aumentada</b>b.
+Graduado con honores en Ingeniería de Sistemas de la <a href="https://www.uceva.edu.co/" target="_blank"><strong>UCEVA</strong></a>, con formación de posgrado en <b>Inteligencia Artificial</b>b y experiencia como desarrollador <b>Full Stack</b>b, docente universitario y creador de experiencias interactivas en <b>Unity y Realidad Aumentada</b>b.
 
 <br>
 
