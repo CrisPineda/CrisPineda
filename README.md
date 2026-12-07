@@ -8,7 +8,7 @@
   </p>
 
   <p>
-    <a href="https://www.christianpinedaalarcon.com" target="_blank">
+    <a href="https://www.wp.christianpinedaalarcon.com" target="_blank">
       <img src="https://img.shields.io/badge/Portafolio_Web-0B0D12?style=for-the-badge&logo=google-chrome&logoColor=8B93D1" alt="Portafolio Web" />
     </a>
     <a href="https://www.linkedin.com/in/cristian-camilo-pineda-alarcon-7b8225188/" target="_blank">
