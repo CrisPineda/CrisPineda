@@ -8,7 +8,7 @@
   </p>
 
   <p>
-    <a href="https://wp.christianpinedaalarcon.com" target="_blank">
+    <a href="https://www.christianpinedaalarcon.com" target="_blank">
       <img src="https://img.shields.io/badge/Portafolio_Web-0B0D12?style=for-the-badge&logo=google-chrome&logoColor=8B93D1" alt="Portafolio Web" />
     </a>
     <a href="https://www.linkedin.com/in/cristian-camilo-pineda-alarcon-7b8225188/" target="_blank">
@@ -24,13 +24,11 @@
 </div>
 
 ---
-<br>
-
+### <img src="https://media.giphy.com/media/bmbtjUZvczoka8zXaV/giphy-downsized-large.gif" width="38" alt="about"> Sobre Mí
 <img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="220" alt="coding">
-Graduado con honores en Ingeniería de Sistemas de la <a href="https://www.uceva.edu.co/" target="_blank"><strong>UCEVA</strong></a>, con formación de posgrado en <b>Inteligencia Artificial</b>b y experiencia como desarrollador <b>Full Stack</b>b, docente universitario y creador de experiencias interactivas en <b>Unity y Realidad Aumentada</b>b.
 
-<br>
-<br>
+Graduado con honores en Ingeniería de Sistemas de la <a href="https://www.uceva.edu.co/" target="_blank"><strong>UCEVA</strong></a> <img src="https://media.giphy.com/media/3cwLpdCalQrML78gbe/giphy.gif" width="30" alt="grad">, con formación de posgrado en **Inteligencia Artificial** y experiencia como desarrollador **Full Stack**, docente universitario y creador de experiencias interactivas en **Unity y Realidad Aumentada**.
+<br></br>
 
 ```csharp
 var Cristian = new Developer {
