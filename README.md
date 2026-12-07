@@ -30,7 +30,6 @@
 Graduado con honores en Ingeniería de Sistemas de la <a href="https://www.uceva.edu.co/" target="_blank"><strong>UCEVA</strong></a>, con formación de posgrado en <b>Inteligencia Artificial</b>b y experiencia como desarrollador <b>Full Stack</b>b, docente universitario y creador de experiencias interactivas en <b>Unity y Realidad Aumentada</b>b.
 
 <br>
-
 ```csharp
 var Cristian = new Developer {
     Role = "Full Stack, AI & Game Developer",
