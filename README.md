@@ -1,27 +1,40 @@
-<h2> Hola, Soy Cristian Camilo Pineda! <img src="https://media.giphy.com/media/fYRw9gQA4Yp8rjKvaD/giphy.gif" width="50"></h2>
-<img align='right' src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="230">
+<div align="center">
+  <h2>
+    Hola, Soy Cristian Camilo Pineda! 
+    <img src="https://media.giphy.com/media/fYRw9gQA4Yp8rjKvaD/giphy.gif" width="42" alt="wave">
+  </h2>
+  <p>
+    <strong>Ingeniero de Sistemas</strong> • <strong>Full Stack Developer</strong> • <strong>Especialista en IA &amp; Desarrollo de Videojuegos (Unity / AR)</strong>
+  </p>
 
-<p><em>Ingeniero de Sistemas de: <p><a href="https://www.uceva.edu.co/"><img src="https://www.uceva.edu.co/wp-content/uploads/2022/03/NuevoLogoWeb.jpg" height="50"/> </a><img src="https://media.giphy.com/media/3cwLpdCalQrML78gbe/giphy.gif" width="60"></p>
-
-
-<p align="left"> <p>Contacto:</p> 
-<a href="https://www.linkedin.com/in/cristian-camilo-pineda-alarcon-7b8225188/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="CristianPineda" height="30" width="40" /></a>
-
-<h1>Mis proyectos: <a href="https://haruhikoruru.itch.io/"><img src="https://media.giphy.com/media/LOtwcbjWL6Pwr2qO8t/giphy.gif" width="50"></a></h1>  
-
-
-### <img src="https://media.giphy.com/media/bmbtjUZvczoka8zXaV/giphy-downsized-large.gif" width="50">   Sobre Mi...  
-
-```C#
-string Cristian = {
-  code: [ "C#" , "Java" , "HTML ", "CSS" , "C" , "Python" , "Java" ],
-  challenge: "Quiero desarrollar un Videojuego AAA"
-}
-```
-
-<img src="https://media.giphy.com/media/j3dFQm1C6ugC8wqeJC/giphy.gif" width="60"> <em><b>Me gusta aprender nuevas cosas </b> sin importar el desafio a cumplir, <b>mi gran sueño es poder expresar mi arte atravez de los videojuegos</b> :D</em>
+  <p>
+    <a href="https://www.christianpinedaalarcon.com" target="_blank">
+      <img src="https://img.shields.io/badge/Portafolio_Web-0B0D12?style=for-the-badge&logo=google-chrome&logoColor=8B93D1" alt="Portafolio Web" />
+    </a>
+    <a href="https://www.linkedin.com/in/cristian-camilo-pineda-alarcon-7b8225188/" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="https://haruhikoruru.itch.io/" target="_blank">
+      <img src="https://img.shields.io/badge/Itch.io_(Juegos)-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" alt="Itch.io" />
+    </a>
+    <a href="mailto:Camilo.991@hotmail.com">
+      <img src="https://img.shields.io/badge/Contacto-12151E?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Email" />
+    </a>
+  </p>
+</div>
 
 ---
 
+### <img src="https://media.giphy.com/media/bmbtjUZvczoka8zXaV/giphy-downsized-large.gif" width="38" alt="about"> Sobre Mí
 
+<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="220" alt="coding">
 
+Graduado con honores en Ingeniería de Sistemas de la <a href="https://www.uceva.edu.co/" target="_blank"><strong>UCEVA</strong></a> <img src="https://media.giphy.com/media/3cwLpdCalQrML78gbe/giphy.gif" width="30" alt="grad">, con formación de posgrado en **Inteligencia Artificial** y experiencia como desarrollador **Full Stack**, docente universitario y creador de experiencias interactivas en **Unity y Realidad Aumentada**.
+
+```csharp
+var Cristian = new Developer {
+    Role = "Full Stack, AI & Game Developer",
+    Code = new[] { "C#", "Python", "JavaScript", "TypeScript", "Java", "PHP", "C++" },
+    Focus = new[] { "Web Escalable", "LLMs & Redes Neuronales", "Videojuegos & AR" },
+    Challenge = "Desarrollar un Videojuego AAA"
+};
